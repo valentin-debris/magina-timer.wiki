@@ -1,0 +1,1 @@
+You can found the documentation on [https://developers.magina.fr/documentation/magina-timer/](https://developers.magina.fr/documentation/magina-timer/)
